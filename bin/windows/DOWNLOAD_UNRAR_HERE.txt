@@ -1,0 +1,9 @@
+Download unrar.exe from:
+https://www.rarlab.com/rar/unrarw64.exe
+
+After downloading, extract and place unrar.exe in this folder.
+
+Direct download link for command-line UnRAR:
+https://www.rarlab.com/rar_add.htm
+
+Look for "UnRAR for Windows" - download the 64-bit version.
